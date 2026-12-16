@@ -47,7 +47,7 @@ analytical relevance of the report.
   
 ## Data Modelling and Architecture
 
-![AdventureWorks Data Model](images/data-model.webp)
+![AdventureWorks Data Model](Images/data-model.png)
 
 The Power BI solution uses a hybrid dimensional data model
 combining star and snowflake schema characteristics.
@@ -160,7 +160,7 @@ The data model provides the analytical foundation for:
 
 ### 1. Executive Overview
 
-![Executive Overview](images/executive-overview.png)
+![Executive Overview](Images/executive-overview.png)
 
 Provides a consolidated view of business performance,
 including revenue, profit, orders, returns and monthly
@@ -184,7 +184,7 @@ pricing or product mix that warrants further investigation.
 
 ### 2. Geographical Analysis
 
-![Geographical Analysis](images/geographical-analysis.png)
+![Geographical Analysis](Images/geographical-analysis.png)
 
 Provides an interactive geographical representation of
 business activity across six countries and three territories.
@@ -200,7 +200,7 @@ and geographical decision-making.
 
 ### 3. Product Performance
 
-![Product Performance](images/product-performance.png)
+![Product Performance](Images/product-performance.png)
 
 Evaluates individual product performance against monthly
 revenue, profit and order targets.
@@ -224,7 +224,7 @@ decisions and profitability management.
 
 ### 4. Customer Insights
 
-![Customer Insights](images/customer-insights.png)
+![Customer Insights](Images/customer-insights.png)
 
 Analyses customer behaviour, purchasing patterns,
 customer segmentation and revenue contribution.
