@@ -224,7 +224,7 @@ decisions and profitability management.
 
 ### 4. Customer Insights
 
-![Customer Insights](Images/customer-insights.png)
+![Customer Insights](Images/customers-insights.png)
 
 Analyses customer behaviour, purchasing patterns,
 customer segmentation and revenue contribution.
